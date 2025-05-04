@@ -120,6 +120,10 @@ feat: 사용자 로그인 기능 구현
 * 모든 인터페이스 정의시에는 앞에 I를 붙인 형태의 이름으로 정의합니다.
 예시: `interface IFormRepository {}`
 
+## 함수 타입
+* 페이지 컴포넌트, 레이아웃 컴포넌트는 전부 function 함수를 사용합니다. (Next.js의 공식 컨벤션)
+* others: 화살표 함수 사용
+
 ## node & npm 버전 통일
 * node : v22.14.0
 * npm : v10.9.2
