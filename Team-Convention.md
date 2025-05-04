@@ -119,7 +119,7 @@ feat: 사용자 로그인 기능 구현
 ## 인터페이스 이름
 * 모든 인터페이스 정의시에는 앞에 I를 붙인 형태의 이름으로 정의합니다. <br>
 예시: `interface IFormRepository {}`
-* 이는 Domain계층의 repositories 폴더내의 파일명 작명규칙에도 적용됩니다. (infra의 repositories파일과 혼돈이 없기위함.)
+* 이는 Domain계층의 repositories 폴더내의 파일명 작명규칙에도 적용됩니다. (infra의 repositories파일과 혼돈이 없기위함.) <br>
 예시: `ISupabase.Repository.ts`
 
 ## 함수 타입
