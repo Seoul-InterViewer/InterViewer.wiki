@@ -125,7 +125,7 @@ feat: 사용자 로그인 기능 구현
 * others: 화살표 함수 사용
 
 `ex) export default function RootLayout() {}`
-`ex2) const Modal() => {}`
+`ex2) const Modal = () => {}`
 
 ## node & npm 버전 통일
 * node : v22.14.0
