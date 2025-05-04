@@ -100,7 +100,7 @@ feat: 사용자 로그인 기능 구현
 * 컴포넌트, DTO, Entity 파일 : PascalCase
 * 이미지, 영상 등 정적 파일: kebab-case
 * others: camelCase
-* 긴 파일명은 역할과 컨텍스트를 명확하게 하기 위해 dot notation을 사용하여 구분한다.
+* usecase, repository 등과 같은 긴 파일명은 역할과 컨텍스트를 명확하게 하기 위해 dot notation을 사용하여 구분한다.
 
 `ex) createTodo.usecase.ts`
 `ex2) todo.test.ts`
