@@ -98,7 +98,8 @@ feat: 사용자 로그인 기능 구현
 
 ## 파일 이름
 * 컴포넌트, DTO, Entity 파일 : PascalCase
-* 이미지, 영상 등 정적 파일: kebab-case
+* 이미지, 영상 등 정적 파일, 라우팅 폴더: kebab-case
+* `[slug]`와 같은 동적 라우팅 폴더: camelCase
 * others: camelCase
 * 긴 파일명은 역할과 컨텍스트를 명확하게 하기 위해 dot notation을 사용하여 구분한다.
 
