@@ -95,8 +95,9 @@ feat: 사용자 로그인 기능 구현
 * camelCase
 
 ## 파일 & 생성자 이름
-* 컴포넌트 파일 : PascalCase
-* other: kebab-case
+* 컴포넌트, 클래스, 타입정의, DTO 파일 : PascalCase
+* 이미지, 영상 등 정적 파일: kebab-case
+* other: camelCase
 
 ## 클래스 & 아이디 이름
 * snake_case
