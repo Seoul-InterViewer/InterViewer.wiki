@@ -92,12 +92,18 @@ feat: 사용자 로그인 기능 구현
   * 템플릿 리터럴 사용을 허용합니다.
 
 ## 변수 이름
-* camelCase
+* 클래스, 컴포넌트, 인터페이스, 타입: PascalCase
+* 훅 함수: use를 접두어로 사용하는 camelCase (useAuth.ts)
+* others: camelCase
 
-## 파일 & 생성자 이름
-* 컴포넌트, 클래스, 타입정의, DTO 파일 : PascalCase
+## 파일 이름
+* 컴포넌트, DTO, Entity 파일 : PascalCase
 * 이미지, 영상 등 정적 파일: kebab-case
-* other: camelCase
+* others: camelCase
+* 긴 파일명은 역할과 컨텍스트를 명확하게 하기 위해 dot notation을 사용하여 구분한다.
+
+`ex) createTodo.usecase.ts`
+`ex2) todo.test.ts`
 
 ## 클래스 & 아이디 이름
 * snake_case
