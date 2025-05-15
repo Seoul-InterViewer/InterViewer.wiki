@@ -127,10 +127,11 @@ feat: 사용자 로그인 기능 구현
 `ex) export default function RootLayout() {}`
 `ex2) const Modal = () => {}`
 
-## import 규칙
-* 컴포넌트 폴더에서는 index를 통한 재 export가 필요합니다. 
+## Import & Export 규칙
+* 컴포넌트 폴더에서는 index.ts를 통한 재 export가 필요합니다. (일관성을 위함)
 
 ```ts
+//index.ts
 export * from "./Input";
 export * from "./input.type";
 export * from "./input.variants";
