@@ -127,5 +127,5 @@ feat: 사용자 로그인 기능 구현
 `ex2) const Modal = () => {}`
 
 ## node & npm 버전 통일
-* node : v22.14.0
-* npm : v10.9.2
+* node : v22.15.1
+* pnpm : v10.11.0
