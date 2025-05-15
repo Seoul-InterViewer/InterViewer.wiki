@@ -90,6 +90,7 @@ feat: 사용자 로그인 기능 구현
 
   * 세미 콜론 사용을 허용합니다.
   * 템플릿 리터럴 사용을 허용합니다.
+  * Double Quote("") 사용만을 허용합니다.
 
 ## 변수 이름
 * 클래스, 컴포넌트, 인터페이스, 타입: PascalCase
@@ -125,6 +126,21 @@ feat: 사용자 로그인 기능 구현
 
 `ex) export default function RootLayout() {}`
 `ex2) const Modal = () => {}`
+
+## import 규칙
+* 컴포넌트 폴더에서는 index를 통한 재 export가 필요합니다. 
+
+```ts
+export * from "./Input";
+export * from "./input.type";
+export * from "./input.variants";
+```
+
+또한 1뎁스(./)를 넘어가는 요소를 import할때는 반드시 @ alias를 통해 import 합니다. 
+
+`import { Input } from "@/app/components/input";` <br>
+`import { Input } from "./Input";` 
+
 
 ## node & npm 버전 통일
 * node : v22.15.1
