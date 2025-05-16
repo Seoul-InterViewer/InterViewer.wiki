@@ -137,7 +137,7 @@ export * from "./input.type";
 export * from "./input.variants";
 ```
 
-또한 1뎁스(./)를 넘어가는 요소를 import할때는 반드시 @ alias를 통해 import 합니다. 
+또한 1뎁스(../)를 넘어가는 요소를 import할때는 반드시 @ alias를 통해 import 합니다. 
 
 `import { Input } from "@/app/components/input";` <br>
 `import { Input } from "./Input";` 
