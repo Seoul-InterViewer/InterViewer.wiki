@@ -142,6 +142,8 @@ export * from "./input.variants";
 `import { Input } from "@/app/components/input";` <br>
 `import { Input } from "./Input";` 
 
+> 개별 파일에서 export default를 사용하지 않고 export const 와 같은 방식으로 export를 하셔야 index.ts에서 유효하게 재 export가 가능해집니다.
+
 
 ## node & npm 버전 통일
 * node : v22.15.1
