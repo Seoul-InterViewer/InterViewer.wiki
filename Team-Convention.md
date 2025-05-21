@@ -113,7 +113,7 @@ feat: 사용자 로그인 기능 구현
 * snake_case
 
 ## 스타일시트
-* 거의 사용되지 않지만, globals.css 제외, module.css 형태로 사용합니다.
+* 거의 사용되지 않지만, globals.css, variables.css 형태로 사용합니다.
 
 ## 인터페이스 이름
 * 모든 인터페이스 정의시에는 앞에 I를 붙인 형태의 이름으로 정의합니다. <br>
