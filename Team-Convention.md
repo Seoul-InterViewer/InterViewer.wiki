@@ -81,7 +81,7 @@ feat: 사용자 로그인 기능 구현
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
 |feature|INTER-00(지라 이슈번호)-기능명(한단어, PascalCase) / INTER-00-ListComponent|develop에 병합|
 |issue|ISSUE-00(이슈번호)-이슈명(한단어, PascalCase) / ISSUE-11-FixTailwindClasses|develop에 병합|
-|hotfix|hotfix/hotfix-#이슈번호/hotfix-#911|main에 병합|
+|hotfix|HOTFIX-00(이슈번호)-hotfix명(한단어, PascalCase) / HOTFIX-911-OptimizeStateTransfer|main에 병합|
 
 ## Lint 규칙
 ### 주요 규칙
