@@ -158,7 +158,6 @@ export * from "./input.variants";
 * node : v22.15.1
 * pnpm : v10.11.0
 
----
 ## 시맨틱 태그 
 
 * 각 페이지의 최상위 부모는 반드시 main태그를 사용합니다. 
