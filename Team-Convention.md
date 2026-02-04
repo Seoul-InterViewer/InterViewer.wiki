@@ -98,9 +98,9 @@ start a review하면 코드에다 다는 코멘트들이 임시저장돼서, 마
 |------|---|---|
 |main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|컴포넌트면 component_feed, 페이지면 page_feed|develop에 병합|
-|issue|이슈명(한단어, PascalCase) / FixTailwindClasses|develop에 병합|
-|hotfix|hotfix명(한단어, PascalCase) / OptimizeStateTransfer|main에 병합|
+|feature|INTER-00(지라 이슈번호)-기능명(한단어, PascalCase) / INTER-00-ListComponent|develop에 병합|
+|issue|ISSUE-00(이슈번호)-이슈명(한단어, PascalCase) / ISSUE-11-FixTailwindClasses|develop에 병합|
+|hotfix|HOTFIX-00(이슈번호)-hotfix명(한단어, PascalCase) / HOTFIX-911-OptimizeStateTransfer|main에 병합|
 
 ## Lint 규칙
 ### 주요 규칙
@@ -165,9 +165,9 @@ export * from "./input.variants";
 > 개별 파일에서 export default를 사용하지 않고 export const 와 같은 방식으로 export를 하셔야 index.ts에서 유효하게 재 export가 가능해집니다.
 
 
-## node & pnpm 버전 통일
+## node & npm 버전 통일
 * node : v22.15.1
-* pnpm : v10.14.0
+* pnpm : v10.11.0
 
 ## 시맨틱 태그 
 
