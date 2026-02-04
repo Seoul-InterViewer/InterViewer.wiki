@@ -98,7 +98,7 @@ start a review하면 코드에다 다는 코멘트들이 임시저장돼서, 마
 |------|---|---|
 |main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|컴포넌트면 component_feed, 페이지면 page_feed
+|feature|컴포넌트면 component_feed, 페이지면 page_feed|develop에 병합|
 |issue|이슈명(한단어, PascalCase) / FixTailwindClasses|develop에 병합|
 |hotfix|hotfix명(한단어, PascalCase) / OptimizeStateTransfer|main에 병합|
 
